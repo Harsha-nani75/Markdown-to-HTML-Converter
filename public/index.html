@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown to HTML Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-code"></i> Markdown to HTML Converter</h1>
+            <p>Convert your Markdown text to HTML in real-time</p>
+        </header>
+
+        <div class="main-content">
+            <div class="editor-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-edit"></i> Markdown Editor</h2>
+                    <div class="toolbar">
+                        <button id="clearBtn" class="btn btn-secondary" title="Clear editor">
+                            <i class="fas fa-trash"></i> Clear
+                        </button>
+                        <button id="sampleBtn" class="btn btn-secondary" title="Load sample markdown">
+                            <i class="fas fa-file-alt"></i> Sample
+                        </button>
+                    </div>
+                </div>
+                <textarea id="markdownEditor" placeholder="Enter your Markdown text here...
+
+# Example Markdown
+
+## Features
+- **Bold text**
+- *Italic text*
+- `Code snippets`
+
+### Code Block
+```javascript
+function hello() {
+    console.log('Hello, World!');
+}
+```
+
+### Links and Images
+[Visit GitHub](https://github.com)
+
+### Lists
+1. First item
+2. Second item
+3. Third item
+
+> This is a blockquote
+
+---
+
+**Happy converting!** 🚀"></textarea>
+            </div>
+
+            <div class="preview-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-eye"></i> HTML Preview</h2>
+                    <div class="toolbar">
+                        <button id="copyHtmlBtn" class="btn btn-primary" title="Copy HTML to clipboard">
+                            <i class="fas fa-copy"></i> Copy HTML
+                        </button>
+                        <button id="downloadBtn" class="btn btn-success" title="Download as HTML file">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+                <div id="htmlPreview" class="preview-content">
+                    <div class="placeholder">
+                        <i class="fas fa-code"></i>
+                        <p>Your converted HTML will appear here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <div class="info-card">
+                <h3><i class="fas fa-info-circle"></i> Markdown Features</h3>
+                <ul>
+                    <li><strong>Headers:</strong> # H1, ## H2, ### H3</li>
+                    <li><strong>Text:</strong> **bold**, *italic*, `code`</li>
+                    <li><strong>Lists:</strong> - bullets, 1. numbers</li>
+                    <li><strong>Links:</strong> [text](url)</li>
+                    <li><strong>Images:</strong> ![alt](url)</li>
+                    <li><strong>Code:</strong> ```language blocks</li>
+                    <li><strong>Blockquotes:</strong> > quoted text</li>
+                </ul>
+            </div>
+            
+            <div class="info-card">
+                <h3><i class="fas fa-cogs"></i> How to Use</h3>
+                <ol>
+                    <li>Type or paste your Markdown text in the editor</li>
+                    <li>See the live HTML preview on the right</li>
+                    <li>Copy the HTML or download as a file</li>
+                    <li>Use the sample button to see example content</li>
+                </ol>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Markdown to HTML Converter | Built with Node.js & Express</p>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
