@@ -31,7 +31,7 @@ A beautiful, real-time Markdown to HTML converter built with Node.js and Express
 
 1. **Clone or download the project**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Harsha-nani75/Markdown-to-HTML-Converter
    cd Markdown-to-HTML-Converter
    ```
 
